@@ -5,12 +5,12 @@ variable "hosts" {
 
 variable "helm_version" {
   type        = string
-  default     = "v4.3.1"
+  default     = "v4.3.3"
   description = "Helm release to install, with its v. Change checksums with it."
 
   validation {
     condition     = can(regex("^v[0-9]+\\.[0-9]+\\.[0-9]+$", var.helm_version))
-    error_message = "helm_version is a release tag such as \"v4.3.1\"."
+    error_message = "helm_version is a release tag such as \"v4.3.3\"."
   }
 }
 
@@ -18,8 +18,8 @@ variable "checksums" {
   type        = map(string)
   description = "SHA-256 of the Helm tarball for each architecture, from get.helm.sh/helm-VERSION-linux-ARCH.tar.gz.sha256sum."
   default = {
-    amd64 = "0403a88ae20913d11b10a2467b50087721fea7581736da6b9d3992f5357fe54b"
-    arm64 = "8cf8f66ecbc252ac8f7f06cca68aba88508ddfde3a6a34feb1678ad1694b4f88"
+    amd64 = "6cdf79e68da335e67f615c89c9ff090ff4733dbfef5ee8fd5f93ffbdd7460656"
+    arm64 = "4df87b2eb63600185b960efb3eb16524e4cc50a0165555943639fae4ca462637"
   }
 }
 
