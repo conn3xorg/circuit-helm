@@ -159,8 +159,8 @@ We ran those two commands by hand on k3s v1.37.1, whose `kubectl` embeds kustomi
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
 | `hosts` | any | Required | Hosts to install Helm on: names to addresses, or to host objects with an `address` and optional `host_key`, `user`, `port`, `private_key_file` and `jump_hosts`. |
-| `helm_version` | string | `"v4.3.1"` | Helm release, with its `v`. |
-| `checksums` | map(string) | The v4.3.1 checksums | SHA-256 of the tarball, for `amd64` and `arm64`. |
+| `helm_version` | string | `"v4.3.3"` | Helm release, with its `v`. |
+| `checksums` | map(string) | The v4.3.3 checksums | SHA-256 of the tarball, for `amd64` and `arm64`. |
 | `releases` | map(object) | `{}` | Chart releases by release name. See below. |
 | `release_host` | string | `null` | Which of `hosts` runs Helm for the releases. When null, the first name in sorted order. |
 | `kubeconfig` | string | `"/etc/rancher/k3s/k3s.yaml"` | Path on the release host of the kubeconfig Helm uses. |
